@@ -17,6 +17,7 @@ See Proposal [FEP-0001: FEP Process](./FEPs/FEP-0001-process/README.md) for a co
  - [FEP-0013: Visual Diffs](https://github.com/pieterhijma/FreeCAD-Enhancement-Proposals/blob/visual-diffs/FEPs/FEP-0013-visual-diffs/README.md)
  - [FEP-0014: Forms](https://github.com/PaddleStroke/FreeCAD-Enhancement-Proposals/blob/forms/FEPs/FEP-0014-Forms/README.md)
  - [FEP-0015: Icon Theming](https://github.com/kadet1090/FreeCAD-Enhancement-Proposals/blob/FEP-0015-icon-theming/FEPs/FEP-0015-icon-theming/README.md)
+ - [FEP-0016: Sheet Design: a core workbench for folded sheet parts](./FEPs/FEP-0016-sheet-design/README.md) - I propose a new core workbench, Sheet Design, for parts that are made from a flat sheet by cutting and folding.
 ### Active
  - [FEP-0001: FEP Process](./FEPs/FEP-0001-process/README.md) - Definition of the FreeCAD Enhancement Process
  - [FEP-0003: FreeCAD Release Schedule and Process](./FEPs/FEP-0003-release-schedule/README.md) - Defines a three-release-per-year CalVer schedule for FreeCAD.
