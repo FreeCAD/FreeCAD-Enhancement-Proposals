@@ -9,7 +9,7 @@
 | Created        | 2026-11-26                                                                         |
 | Updated        | 2026-11-28                                                                         |
 | Discussion     | [FreeCAD #31913](https://github.com/FreeCAD/FreeCAD/issues/31913)                  |
-| Implementation | Prototype branch: link to follow. [Documentation](https://sliptonic.github.io/SheetDesign_DOC/) |
+| Implementation | https://github.com/sliptonic/FreeCAD/tree/sheetmetal-poc                        |
 
 I propose a new core workbench, **Sheet Design**, for parts that are made from a flat sheet by cutting and folding. It covers sheet metal and it covers packaging. A working prototype exists.
 
@@ -67,9 +67,9 @@ Nothing existing changes. The addon keeps working and both can be installed toge
 
 ## Implementation
 
-The prototype is on a branch. It builds with FreeCAD and has 232 automated tests, including one that folds all 56 box styles.
+The prototype is on the branch linked above. It builds with FreeCAD and has 232 automated tests, including one that folds all 56 box styles.
 
-It has 17 commands and covers what I'd consider the minimum for a core workbench. The documentation at the link above lists them, and is partly generated from the workbench itself.
+It has 17 commands and covers what I'd consider the minimum for a core workbench. The documentation (see References) lists them, and is partly generated from the workbench itself. There is also a short video of it in use.
 
 Where it is behind: it has had no real users, it has only been built on Linux, the tests aren't in CI, and there are no translations. The addon has ten years of use behind it. I'd close that gap by what users ask for, not by copying the addon feature for feature.
 
@@ -88,6 +88,7 @@ I'm willing to do the work to get it merged and to maintain it.
 - FEP-0007, Consistent language
 - Fibre Box Handbook, box styles chapter
 - Sheet Design documentation: https://sliptonic.github.io/SheetDesign_DOC/
+- Sheet Design demonstration video: https://youtu.be/J7YeQ50pC-Y
 
 ## License / Copyright
 
